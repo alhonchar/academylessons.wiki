@@ -1,2 +1,2 @@
 Welcome to the academylessons wiki!
-you should go here [notes](https://github.com/marketplace)
+you should go here [Marketplace](https://github.com/marketplace)
